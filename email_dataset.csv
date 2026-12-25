@@ -1,0 +1,11 @@
+email_text,label
+"Your bank account is blocked. Verify your password now",phishing
+"Congratulations! You won a free iPhone",spam
+"Your college assignment is due tomorrow",legitimate
+"Click here to claim your free reward",spam
+"Your account security needs urgent verification",phishing
+"Meeting scheduled for tomorrow at 10 AM",legitimate
+"Your parcel delivery is waiting. Confirm your details",suspicious
+"Please find the attached project report",legitimate
+"Limited time offer! Buy one get one free",spam
+"Your password reset request was received",legitimate
